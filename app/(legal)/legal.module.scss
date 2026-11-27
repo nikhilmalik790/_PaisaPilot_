@@ -1,0 +1,60 @@
+.page {
+  padding: clamp(20px, 5vw, 64px) 16px;
+  min-height: 100vh;
+}
+
+.document {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: clamp(20px, 5vw, 48px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.document h1 {
+  margin: 16px 0 10px;
+  color: var(--forest);
+  font-size: clamp(28px, 5vw, 42px);
+  line-height: 1.15;
+}
+
+.document h2 {
+  color: var(--forest);
+  font-size: 18px;
+  margin: 26px 0 8px;
+}
+
+.document p,
+.document ul {
+  margin: 0 0 12px;
+}
+
+.document ul {
+  padding-inline-start: 22px;
+}
+
+.document li + li {
+  margin-top: 8px;
+}
+
+.document a {
+  color: var(--forest);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.home {
+  font-weight: 700;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
