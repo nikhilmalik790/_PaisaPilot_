@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ThemeToggle from '@/components/ThemeToggle';
 import type { ReactNode } from 'react';
 import styles from './legal.module.scss';
 
@@ -10,7 +11,10 @@ export default function LegalLayout({ children }: { children: ReactNode }) {
   return (
     <main className={styles.page}>
       <article className={styles.document}>
-        <Link className={styles.home} href="/">PaisaPilot home</Link>
+        <div className="theme-page-header">
+          <Link className={styles.home} href="/">PaisaPilot home</Link>
+          <ThemeToggle />
+        </div>
         {children}
         <section id="contact">
           <h2>Contact</h2>

@@ -3,6 +3,7 @@
 
 import { useRef, useState } from "react";
 import Link from "next/link";
+import ThemeToggle from '@/components/ThemeToggle';
 import { isAuthError, isAuthRetryableFetchError } from "@supabase/supabase-js";
 import styles from "./signup.module.scss";
 import { createClient } from "@/lib/supabase/client";
@@ -102,9 +103,12 @@ export default function SignupPage() {
   return (
     <main className={styles.page}>
       <section className={styles.signupCard}>
-        <Link href="/" className={styles.logo}>
-          PaisaPilot<span>.</span>
-        </Link>
+        <div className="theme-page-header">
+          <Link href="/" className={styles.logo}>
+            PaisaPilot<span>.</span>
+          </Link>
+          <ThemeToggle />
+        </div>
 
         <div className={styles.heading}>
           <h1>Create your account</h1>

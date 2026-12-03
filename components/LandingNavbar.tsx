@@ -1,5 +1,6 @@
 
 import Link from 'next/link';
+import ThemeToggle from '@/components/ThemeToggle';
 import styles from './LandingNavbar.module.scss';
 
 export default function LandingNavbar() {
@@ -17,6 +18,7 @@ export default function LandingNavbar() {
         </div>
 
         <div className={styles.actions}>
+          <ThemeToggle />
           <Link href="/login" className={styles.login}>
             Login
           </Link>

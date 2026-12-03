@@ -5,6 +5,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { FormEvent, ReactNode } from 'react';
 import Link from 'next/link';
+import ThemeToggle from '@/components/ThemeToggle';
 import dynamic from 'next/dynamic';
 import { useSearchParams } from 'next/navigation';
 
@@ -924,6 +925,7 @@ export default function FinanceApp({ invoiceEmailEnabled, initialTab, accountDel
           </div>
 
           <div className={styles.topActions}>
+            <ThemeToggle />
             <button
               className={styles.iconBtn}
               aria-label="Notifications"

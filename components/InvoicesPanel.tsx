@@ -9,6 +9,7 @@ import type { InvoiceItem } from '@/lib/invoiceItems';
 import type { InvoiceBalanceFilter, PaymentDateRange } from '@/lib/types';
 import type { createClient } from '@/lib/supabase/client';
 import InvoiceEmailDraft from './InvoiceEmailDraft';
+import InvoiceAnalytics from './InvoiceAnalytics';
 import PrintableInvoice from './PrintableInvoice';
 import styles from './FinanceApp.module.scss';
 
@@ -737,6 +738,17 @@ export default function InvoicesPanel({ supabase, userId, currency, businessName
             </p>
           )}
         </>
+      )}
+      {!loading && !loadError && !invalidRange && (
+        <InvoiceAnalytics
+          invoices={visibleInvoices.map((invoice) => ({
+            amount: invoice.amount,
+            currency: invoice.currency,
+            paid_at: invoice.paid_at,
+            status: invoiceStatus(invoice, today),
+          }))}
+          preferredCurrency={currency}
+        />
       )}
       <ul className={styles.customerList}>
         {pageInvoices.map((invoice) => (

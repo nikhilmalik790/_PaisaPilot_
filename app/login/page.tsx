@@ -4,6 +4,7 @@
 import { useRef, useState } from "react";
 import { isAuthError, isAuthRetryableFetchError } from '@supabase/supabase-js';
 import Link from "next/link";
+import ThemeToggle from '@/components/ThemeToggle';
 import styles from "./login.module.scss";
 
 import { createClient } from "@/lib/supabase/client";
@@ -54,9 +55,12 @@ export default function LoginPage() {
   return (
     <main className={styles.page}>
       <section className={styles.loginCard}>
-        <Link href="/" className={styles.logo}>
-          PaisaPilot<span>.</span>
-        </Link>
+        <div className="theme-page-header">
+          <Link href="/" className={styles.logo}>
+            PaisaPilot<span>.</span>
+          </Link>
+          <ThemeToggle />
+        </div>
 
         <div className={styles.heading}>
           <h1>Welcome Back</h1>

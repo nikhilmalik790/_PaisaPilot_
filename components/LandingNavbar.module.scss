@@ -1,7 +1,8 @@
 
 .header {
   width: 100%;
-  background: var(--surface);
+  background: var(--glass);
+  backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--line);
 }
 
@@ -48,7 +49,7 @@
 
 .getStarted {
   padding: 12px 22px;
-  border-radius: 7px;
+  border-radius: 999px;
   background: var(--forest);
   color: var(--surface);
   font-size: 14px;
